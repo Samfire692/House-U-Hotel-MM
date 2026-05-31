@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House U Hotel MM | Premium Hospitality</title>
+    
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Premium Google Fonts: Inter for high-end UI readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom elegant headings font via fontshare -->
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome for minimal icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .heading-luxury { font-family: 'Clash Display', sans-serif; font-weight: 600; letter-spacing: -0.02em; }
+    </style>
+</head>
+<body class="bg-[#FCFCFC] text-slate-900 antialiased relative selection:bg-amber-100">
+
+    <!-- --- FLOATING CONTACT HUB --- -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
+        <a href="https://wa.me/2348148808800?text=Hello%20House%20U%20Hotel%20MM,%20I%20would%20like%20to%20make%20a%20reservation." 
+           target="_blank" 
+           class="bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:scale-105 transition-transform flex items-center justify-center">
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+        </a>
+    </div>
+
+    <!-- --- MINIMAL NAVBAR --- -->
+    <nav class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100 px-4 md:px-12 py-5">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <span class="heading-luxury text-lg uppercase tracking-wider text-slate-900">House U Hotel <span class="text-amber-600">MM</span></span>
+            <div class="hidden md:flex space-x-8 text-xs uppercase tracking-widest font-semibold text-slate-500">
+                <a href="#about" class="hover:text-amber-600 transition-colors">The Hotel</a>
+                <a href="#rooms" class="hover:text-amber-600 transition-colors">Rooms & Rates</a>
+                <a href="#amenities" class="hover:text-amber-600 transition-colors">Amenities</a>
+                <a href="#reviews" class="hover:text-amber-600 transition-colors">Reviews</a>
+                <a href="#policies" class="hover:text-amber-600 transition-colors">Policies</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+2348148808800" class="hidden sm:inline-block text-xs font-bold uppercase tracking-wider text-slate-800 hover:text-amber-600 transition-colors">
+                    +234 814 880 8800
+                </a>
+                <a href="tel:+2347008808800" class="bg-slate-900 hover:bg-amber-600 text-white font-medium text-xs uppercase tracking-wider px-5 py-3 rounded-md transition-colors">
+                    Call Desk
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- --- ELEGANT MINIMALIST HERO --- -->
+    <header class="relative bg-slate-50 border-b border-slate-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 min-h-[75vh]">
+            
+            <div class="flex flex-col justify-center px-4 md:px-12 py-16 lg:py-0 z-10">
+                <div class="inline-flex items-center gap-2 bg-amber-50 text-amber-800 px-3.5 py-1.5 rounded-md text-[11px] font-semibold uppercase tracking-wider border border-amber-200/60 w-fit mb-6">
+                    <i class="fa-solid fa-star text-[10px]"></i> 2-Star Rated Hospitality
+                </div>
+                <h1 class="heading-luxury text-4xl md:text-6xl text-slate-900 mb-6 leading-[1.1]">
+                    Comfortable Lodging. <br>
+                    <span class="text-amber-600 font-medium">Fair Pricing.</span>
+                </h1>
+                <p class="text-sm md:text-base text-slate-500 max-w-xl mb-10 font-normal leading-relaxed">
+                    Welcome to House U Hotel MM. Enjoy clean layouts, tailored guest services, and cozy accommodations located beautifully close to the Lagos NYSC Orientation Camp in Iyana-Ipaja.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 items-start sm:items-center pt-4 border-t border-slate-200">
+                    <div class="pr-6">
+                        <span class="block text-[10px] uppercase font-bold text-slate-400 tracking-wider">Rooms From</span>
+                        <span class="text-xl font-bold text-slate-900">₦23,000 <span class="text-xs font-normal text-slate-400">/ night</span></span>
+                    </div>
+                    <a href="https://wa.me/2348148808800" target="_blank" class="w-full sm:w-auto bg-slate-900 hover:bg-amber-600 text-white text-xs font-bold uppercase tracking-wider py-4 px-8 rounded-md transition-colors shadow-sm flex items-center justify-center gap-2">
+                        Book via WhatsApp <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative min-h-[300px] lg:min-h-0 bg-slate-200">
+                <img 
+                  src="assets/supplier_house_u_hotel_mm_393877_1_900x550.jpg" 
+                  alt="House U Hotel MM Pristine Exterior View" 
+                  class="absolute inset-0 w-full h-full object-cover"
+                />
+            </div>
+
+        </div>
+    </header>
+
+    <!-- --- ABOUT HOTEL PRESENTATION --- -->
+    <section id="about" class="py-24 px-4 md:px-12 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+            
+            <div class="lg:col-span-6 space-y-6">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-600 block">The Destination</span>
+                <h2 class="heading-luxury text-2xl md:text-4xl text-slate-900">A Relaxing Hub in Alimosho LGA</h2>
+                <p class="text-slate-500 text-sm md:text-base leading-relaxed font-normal">
+                    House U Hotel MM is highly favored by travelers looking for seamless accessibility and peaceful rest. Our hotel pairs warm, polite desk interaction with clean interior alignments to offer you a satisfying stay without extreme costs.
+                </p>
+                
+                <div class="space-y-3 pt-4">
+                    <div class="flex gap-3 items-start p-4 bg-slate-50 border border-slate-100 rounded-md">
+                        <i class="fa-solid fa-map-location text-slate-400 mt-1"></i>
+                        <p class="text-xs text-slate-600 font-medium leading-relaxed">
+                            11/13 Banjo Alaran (Adebayo Johnson) Street, Off Abeokuta Express Way, Pako Bus Stop By Propel Petrol Station, Iyana Ipaja, Lagos.
+                        </p>
+                    </div>
+                    <div class="flex gap-3 items-center p-4 bg-slate-50 border border-slate-100 rounded-md">
+                        <i class="fa-solid fa-phone text-slate-400"></i>
+                        <p class="text-xs text-slate-600 font-medium">
+                            Front Desk Assistance: <span class="text-slate-900 font-bold">+234 814 880 8800</span> or <span class="text-slate-900 font-bold">+234 700 880 8800</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-6">
+                <div class="h-[320px] md:h-[420px] rounded-lg overflow-hidden bg-slate-100 shadow-sm border border-slate-200">
+                    <img 
+                      src="assets/about-img.jpg" 
+                      alt="House U Hotel Interior Architecture" 
+                      class="w-full h-full object-cover"
+                    />
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- --- CLEAN & READABLE ROOMS SECTION --- -->
+    <section id="rooms" class="py-24 bg-slate-50 border-y border-slate-100 px-4 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-600 block mb-2">Accommodations</span>
+                <h2 class="heading-luxury text-2xl md:text-4xl text-slate-900">Select Room Category</h2>
+                <p class="text-slate-400 text-xs md:text-sm mt-1">All spaces feature modern air-conditioning, crisp bedding, clean styling, and flat screen TVs.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Standard Room -->
+                <div class="bg-white rounded-lg border border-slate-200/80 overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div class="h-44 bg-slate-100 overflow-hidden"><img src="assets/room-sample.jpeg" alt="Standard Room" class="w-full h-full object-cover"></div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-900 tracking-tight mb-1">Standard Room</h4>
+                            <p class="text-xs text-slate-400 font-normal leading-relaxed">Pristine individual layout arrangement perfect for quiet corporate transits.</p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="font-semibold text-slate-900 text-sm">₦23,000<span class="text-[10px] font-normal text-slate-400">/nt</span></span>
+                            <a href="https://wa.me/2348148808800?text=I%20want%20to%20book%20the%20Standard%20Room" target="_blank" class="text-[11px] font-bold uppercase tracking-wider text-amber-700 bg-amber-50 hover:bg-amber-100 px-3 py-2 rounded">Select</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deluxe Room -->
+                <div class="bg-white rounded-lg border border-slate-200/80 overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div class="h-44 bg-slate-100 overflow-hidden"><img src="assets/room-sample.jpeg" alt="Deluxe Room" class="w-full h-full object-cover"></div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-900 tracking-tight mb-1">Deluxe Room</h4>
+                            <p class="text-xs text-slate-400 font-normal leading-relaxed">Spacious modern interior framing featuring sleek television styling setups.</p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="font-semibold text-slate-900 text-sm">₦24,000<span class="text-[10px] font-normal text-slate-400">/nt</span></span>
+                            <a href="https://wa.me/2348148808800?text=I%20want%20to%20book%20the%20Deluxe%20Room" target="_blank" class="text-[11px] font-bold uppercase tracking-wider text-amber-700 bg-amber-50 hover:bg-amber-100 px-3 py-2 rounded">Select</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Executive Room -->
+                <div class="bg-white rounded-lg border border-slate-200/80 overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div class="h-44 bg-slate-100 overflow-hidden"><img src="assets/room-sample.jpeg" alt="Executive Room" class="w-full h-full object-cover"></div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-900 tracking-tight mb-1">Executive Room</h4>
+                            <p class="text-xs text-slate-400 font-normal leading-relaxed">Enhanced floor arrangements with deep comfort elements built for premium business travelers.</p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="font-semibold text-slate-900 text-sm">₦27,000<span class="text-[10px] font-normal text-slate-400">/nt</span></span>
+                            <a href="https://wa.me/2348148808800?text=I%20want%20to%20book%20the%20Executive%20Room" target="_blank" class="text-[11px] font-bold uppercase tracking-wider text-amber-700 bg-amber-50 hover:bg-amber-100 px-3 py-2 rounded">Select</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Luxury Suite -->
+                <div class="bg-white rounded-lg border border-slate-200/80 overflow-hidden flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div class="h-44 bg-slate-100 overflow-hidden"><img src="assets/room-sample.jpeg" alt="Luxury Suite" class="w-full h-full object-cover"></div>
+                    <div class="p-5 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-900 tracking-tight mb-1">Luxury Suite</h4>
+                            <p class="text-xs text-slate-400 font-normal leading-relaxed">The premier suite configuration offering expansive space and pristine design alignment.</p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="font-semibold text-slate-900 text-sm">₦30,000<span class="text-[10px] font-normal text-slate-400">/nt</span></span>
+                            <a href="https://wa.me/2348148808800?text=I%20want%20to%20book%20the%20Luxury%20Suite" target="_blank" class="text-[11px] font-bold uppercase tracking-wider text-amber-700 bg-amber-50 hover:bg-amber-100 px-3 py-2 rounded">Select</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- MINIMAL AMENITIES PRESENTATION --- -->
+    <section id="amenities" class="py-24 px-4 md:px-12 max-w-7xl mx-auto">
+        <div class="mb-16 text-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-600 block mb-2">Property Features</span>
+            <h2 class="heading-luxury text-2xl md:text-4xl text-slate-900">Facilities & Services</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="space-y-3">
+                <div class="text-amber-600 text-lg"><i class="fa-solid fa-bolt"></i></div>
+                <h5 class="font-bold text-sm text-slate-900">Power & Connectivity</h5>
+                <p class="text-xs text-slate-400 font-normal leading-relaxed">24-hour constant power delivery backed by standby soundproof generators, full AC systems, and wireless internet layout.</p>
+            </div>
+            <div class="space-y-3">
+                <div class="text-amber-600 text-lg"><i class="fa-solid fa-glass-cheers"></i></div>
+                <h5 class="font-bold text-sm text-slate-900">Food & Lounge</h5>
+                <p class="text-xs text-slate-400 font-normal leading-relaxed">A modern on-site restaurant cooking great meals alongside a completely stocked cold-drinks bar and executive guest lounge room.</p>
+            </div>
+            <div class="space-y-3">
+                <div class="text-amber-600 text-lg"><i class="fa-solid fa-shirt"></i></div>
+                <h5 class="font-bold text-sm text-slate-900">Guest Services</h5>
+                <p class="text-xs text-slate-400 font-normal leading-relaxed">Daily meticulous laundry services, structured internal room delivery orders, and fast automated airport transport arrangement hub.</p>
+            </div>
+            <div class="space-y-3">
+                <div class="text-amber-600 text-lg"><i class="fa-solid fa-shield-halved"></i></div>
+                <h5 class="font-bold text-sm text-slate-900">Premises Setup</h5>
+                <p class="text-xs text-slate-400 font-normal leading-relaxed">Adequate vehicle parking space and security guard detail structures. Please note that there is <strong>no swimming pool facility</strong> on-site.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- BRAND NEW REVIEWS / TESTIMONIALS SECTION --- -->
+    <section id="reviews" class="py-24 bg-slate-50 border-t border-slate-100 px-4 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-12 text-center">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-600 block mb-2">Guest Feedback</span>
+                <h2 class="heading-luxury text-2xl md:text-4xl text-slate-900">Verified Guest Reviews</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-white p-6 rounded-lg border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="flex text-amber-500 gap-1 text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed italic">
+                            "Perfect location for anyone visiting the NYSC camp. The staff are highly professional, and the room layout was exceptionally clean and organized."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-full bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-xs">O</div>
+                        <div>
+                            <h5 class="font-bold text-xs text-slate-900">Olawale T.</h5>
+                            <span class="text-[10px] text-slate-400 block">Verified Business Traveler</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-6 rounded-lg border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="flex text-amber-500 gap-1 text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed italic">
+                            "What surprised me most was the constant power supply. For this rate in Lagos, getting reliable AC and helpful staff is an absolute steal."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-full bg-slate-100 text-slate-800 flex items-center justify-center font-bold text-xs">C</div>
+                        <div>
+                            <h5 class="font-bold text-xs text-slate-900">Chidi E.</h5>
+                            <span class="text-[10px] text-slate-400 block">Weekend Guest</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-6 rounded-lg border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="flex text-amber-500 gap-1 text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed italic">
+                            "Safe space, calm atmosphere, and a fully stocked bar right downstairs. Checking in with cash was smooth. Will definitely book again."
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-full bg-amber-50 text-amber-900 flex items-center justify-center font-bold text-xs">A</div>
+                        <div>
+                            <h5 class="font-bold text-xs text-slate-900">Aisha M.</h5>
+                            <span class="text-[10px] text-slate-400 block">Transit Tourist</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- POLICIES BOARD --- -->
+    <section id="policies" class="py-20 bg-slate-900 text-white px-4 md:px-12">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="heading-luxury text-xl md:text-3xl text-center mb-12 tracking-wide text-white">Hotel Stay Policies</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="space-y-2 border-l border-amber-500/30 pl-4">
+                    <span class="text-[10px] uppercase font-bold tracking-widest text-slate-400 block">Timings</span>
+                    <h5 class="font-bold text-sm">Check-In / Out</h5>
+                    <p class="text-xs text-slate-400 font-light">Check-In starting from 2:00 PM. Check-Out window ends at 12:00 PM.</p>
+                </div>
+                <div class="space-y-2 border-l border-amber-500/30 pl-4">
+                    <span class="text-[10px] uppercase font-bold tracking-widest text-slate-400 block">Settlement</span>
+                    <h5 class="font-bold text-sm">Strictly Cash Only</h5>
+                    <p class="text-xs text-slate-400 font-light">All balance payments must be handled strictly with <strong>cash transactions</strong> at checking counters.</p>
+                </div>
+                <div class="space-y-2 border-l border-amber-500/30 pl-4">
+                    <span class="text-[10px] uppercase font-bold tracking-widest text-slate-400 block">Families</span>
+                    <h5 class="font-bold text-sm">Children Lodging</h5>
+                    <p class="text-xs text-slate-400 font-light">Lodging is absolutely free for children accompanying parents under the age of 12.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- FOOTER --- -->
+    <footer class="bg-white text-slate-500 pt-16 pb-8 px-4 md:px-12 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 mb-12 text-xs">
+            <div class="space-y-3">
+                <h4 class="heading-luxury text-sm tracking-wider text-slate-900 uppercase">House U Hotel MM</h4>
+                <p class="leading-relaxed font-normal text-slate-400">
+                    Sleek, practical, and highly comfortable 2-star hotel stay tailored beautifully for budget travelers, situated right in Alimosho, Lagos.
+                </p>
+            </div>
+            <div class="space-y-3">
+                <h4 class="font-bold uppercase text-slate-900 tracking-wider">Contact Channels</h4>
+                <p class="text-slate-400 flex items-start gap-2">
+                    <i class="fa-solid fa-location-dot mt-0.5 text-slate-400"></i>
+                    11/13 Banjo Alaran St, Off Abeokuta Express Way, Iyana Ipaja, Lagos
+                </p>
+                <p class="text-slate-500 font-medium">
+                    Desk Lines: <a href="tel:+2348148808800" class="text-slate-900 font-bold hover:underline">+234 814 880 8800</a> or <a href="tel:+2347008808800" class="text-slate-900 font-bold hover:underline">+234 700 880 8800</a>
+                </p>
+            </div>
+            <div class="space-y-2">
+                <h4 class="font-bold uppercase text-slate-900 tracking-wider">Transit Destinations</h4>
+                <ul class="text-slate-400 space-y-1">
+                    <li>• Lagos NYSC Orientation Camp</li>
+                    <li>• God is Good Motors (GIGM) Park</li>
+                    <li>• Iyana Ipaja Garage Hub</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-8 border-t border-slate-100 text-center text-slate-400 text-[11px] font-normal">
+            &copy; 2026 House U Hotel MM. Engineered for optimal high-end mobile rendering layout structure.
+        </div>
+    </footer>
+
+</body>
+</html>
